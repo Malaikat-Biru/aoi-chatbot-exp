@@ -1,4 +1,5 @@
 import OpenAI from "openai";
+import tokenTracker from "../services/tokenTracker.js";
 
 class AzureOpenAIService {
   constructor() {
@@ -24,6 +25,11 @@ class AzureOpenAIService {
       });
 
       const answer = response.choices[0].message.content;
+
+      if (response.usage) {
+        tokenTracker.track(conversationId, response.usage);
+      }
+
       console.log(`✅ Response received (${answer.length} chars)`);
       return answer;
     } catch (error) {
