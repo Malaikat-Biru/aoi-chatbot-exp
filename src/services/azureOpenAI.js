@@ -1,27 +1,28 @@
-import { AzureOpenAI } from "openai";
+import OpenAI from "openai";
 
 class AzureOpenAIService {
   constructor() {
-    this.client = new AzureOpenAI({
-      endpoint: process.env.AZURE_OPENAI_ENDPOINT,
+    this.client = new OpenAI({
+      baseURL: process.env.AZURE_OPENAI_ENDPOINT,
       apiKey: process.env.AZURE_OPENAI_API_KEY,
-      apiVersion: "2025-04-01-preview",
     });
+
     this.deploymentName =
       process.env.AZURE_OPENAI_DEPLOYMENT_NAME || "DeepSeek-V4-Pro";
-    console.log(`✅ Azure OpenAI ready (deployment: ${this.deploymentName})`);
+    console.log(`✅ DeepSeek client ready (model: ${this.deploymentName})`);
   }
 
-  // Chat completion — send messages, get answer back
   async chat(messages) {
     try {
-      console.log("🤖 Calling Azure OpenAI (DeepSeek-V4-Pro)...");
+      console.log(`🤖 Calling ${this.deploymentName}...`);
+
       const response = await this.client.chat.completions.create({
         model: this.deploymentName,
         messages,
         max_tokens: 2000,
         temperature: 0.7,
       });
+
       const answer = response.choices[0].message.content;
       console.log(`✅ Response received (${answer.length} chars)`);
       return answer;
