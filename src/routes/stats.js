@@ -1,5 +1,5 @@
 import { Router } from "express";
-import tokenTracker from "../services/tokenTracker";
+import tokenTracker from "../services/tokenTracker.js";
 
 const router = Router();
 
