@@ -1,0 +1,338 @@
+[
+  {
+    "itemName": "Tinju Killiam",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "766",
+    "stability": "60%",
+    "stat": [
+      {
+        "statName": "Dark Element%",
+        "statValue": "1"
+      },
+      {
+        "statName": "Damage to Light%",
+        "statValue": "15"
+      },
+      {
+        "statName": "Short Range Damage%",
+        "statValue": "12"
+      },
+      {
+        "statName": "Agi%",
+        "statValue": "12"
+      },
+      {
+        "statName": "Critical Rate",
+        "statValue": "100"
+      },
+      {
+        "statName": "Atk Up (Str%)",
+        "statValue": "100"
+      },
+      {
+        "statName": "MaxMP",
+        "statValue": "-410"
+      }
+    ]
+  },
+  {
+    "itemName": "Pedang Kayu Luke",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "292",
+    "stability": "70%",
+    "stat": [
+      {
+        "statName": "Damage to Normal%",
+        "statValue": "35"
+      },
+      {
+        "statName": "Short Range Damage%",
+        "statValue": "6"
+      },
+      {
+        "statName": "Unsheate%",
+        "statValue": "6"
+      },
+      {
+        "statName": "Critical Rate",
+        "statValue": "60"
+      },
+      {
+        "statName": "Motion Speed%",
+        "statValue": "10"
+      },
+      {
+        "statName": "Atk Up (Agi%)",
+        "statValue": "250"
+      },
+      {
+        "statName": "Charge reduce%",
+        "statValue": "-100"
+      }
+    ]
+  },
+  {
+    "itemName": "Pistol Air Sitri",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "584",
+    "stability": "50%",
+    "stat": [
+      {
+        "statName": "Water Element",
+        "statValue": "1"
+      },
+      {
+        "statName": "Magic Penetration",
+        "statValue": "100"
+      },
+      {
+        "statName": "Atk Speed",
+        "statValue": "1000"
+      },
+      {
+        "statName": "Cast Speed%",
+        "statValue": "70"
+      },
+      {
+        "statName": "Magic Resist%",
+        "statValue": "40"
+      },
+      {
+        "statName": "Item Speed",
+        "statValue": "-1.0 sec"
+      },
+      {
+        "statName": "Bantuan Sakti",
+        "statValue": "2 sec"
+      }
+    ]
+  },
+  {
+    "itemName": "Tombak Gading Badai Es",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "1168",
+    "stability": "60%",
+    "stat": [
+      {
+        "statName": "Water Element",
+        "statValue": "1"
+      },
+      {
+        "statName": "Damage To Fire%",
+        "statValue": "20"
+      },
+      {
+        "statName": "Atk%",
+        "statValue": "12"
+      },
+      {
+        "statName": "Atk Speed%",
+        "statValue": "50"
+      },
+      {
+        "statName": "Critical Rate",
+        "statValue": "50"
+      },
+      {
+        "statName": "Non Tumble",
+        "statValue": "1"
+      },
+      {
+        "statName": "Atk Speed% (Heavy)",
+        "statValue": "50"
+      }
+    ]
+  },
+  {
+    "itemName": "Manifestasi Aspirasi",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "456",
+    "stability": "70%",
+    "stat": [
+      {
+        "statName": "Mana Element",
+        "statValue": "1"
+      },
+      {
+        "statName": "Damage To Normal%",
+        "statValue": "35"
+      },
+      {
+        "statName": "Matk%",
+        "statValue": "12"
+      },
+      {
+        "statName": "Critical Rate%",
+        "statValue": "100"
+      },
+      {
+        "statName": "Cast Speed%",
+        "statValue": "100"
+      },
+      {
+        "statName": "Motion Speed%",
+        "statValue": "10"
+      },
+      {
+        "statName": "Attack Mp Recovery%",
+        "statValue": "-100"
+      },
+      {
+        "statName": "Deff%",
+        "statValue": "-100"
+      },
+      {
+        "statName": "M.Deff%",
+        "statValue": "-100"
+      }
+    ]
+  },
+  {
+    "itemName": "Tongkat Lucia",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "730",
+    "stability": "60%",
+    "stat": [
+      {
+        "statName": "Dark Element%",
+        "statValue": "1"
+      },
+      {
+        "statName": "Damage to Light%",
+        "statValue": "15"
+      },
+      {
+        "statName": "matk%",
+        "statValue": "12"
+      },
+      {
+        "statName": "Int%",
+        "statValue": "12"
+      },
+      {
+        "statName": "MaxMP",
+        "statValue": "1000"
+      },
+      {
+        "statName": "Cast Speed%",
+        "statValue": "60"
+      },
+      {
+        "statName": "Magic Penetration%",
+        "statValue": "20"
+      }
+    ]
+  },
+  {
+    "itemName": "Pedang Api Penyucian",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "1095",
+    "stability": "70%",
+    "stat": [
+      {
+        "statName": "Fire Element",
+        "statValue": "1"
+      },
+      {
+        "statName": "Damage To Earth%",
+        "statValue": "40"
+      },
+      {
+        "statName": "Critical Rate",
+        "statValue": "75"
+      },
+      {
+        "statName": "Physical Penetration%",
+        "statValue": "25"
+      },
+      {
+        "statName": "Guard Recharge%",
+        "statValue": "50"
+      },
+      {
+        "statName": "Guard Power%",
+        "statValue": "50"
+      },
+      {
+        "statName": "Evasion Recharge%",
+        "statValue": "50"
+      },
+      {
+        "statName": "Bowling Reduce%",
+        "statValue": "50"
+      }
+    ]
+  },
+  {
+    "itemName": "Busur Sven",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "438",
+    "stability": "60%",
+    "stat": [
+      {
+        "statName": "wind Element",
+        "statValue": "1"
+      },
+      {
+        "statName": "Long Range Damage%",
+        "statValue": "12"
+      },
+      {
+        "statName": "Atk Speed",
+        "statValue": "1200"
+      },
+      {
+        "statName": "Attack MP Recovery",
+        "statValue": "30"
+      },
+      {
+        "statName": "Absolite Dodge%",
+        "statValue": "20"
+      },
+      {
+        "statName": "Atk Speed (Arrow)",
+        "statValue": "1200"
+      },
+      {
+        "statName": "Anticipate% (Arrow)",
+        "statValue": "40"
+      }
+    ]
+  },
+  {
+    "itemName": "Historia",
+    "itemFrom": "Collabortion Event : Nageki No Bourei wa Intai Sintai",
+    "baseWatk": "730",
+    "stability": "80%",
+    "stat": [
+      {
+        "statName": "light Element",
+        "statValue": "1"
+      },
+      {
+        "statName": "Short Range Damage%",
+        "statValue": "12"
+      },
+      {
+        "statName": "Critical Rate",
+        "statValue": "70"
+      },
+      {
+        "statName": "Physical Resist%",
+        "statValue": "35"
+      },
+      {
+        "statName": "Magic Resist%",
+        "statValue": "35"
+      },
+      {
+        "statName": "Frac Barrier% (Heavy)",
+        "statValue": "7"
+      },
+      {
+        "statName": "Aggro% (Heavy)",
+        "statValue": "79"
+      }
+    ]
+  }
+]

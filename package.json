@@ -1,24 +1,19 @@
 {
-  "name": "be-toram-chatbot",
+  "name": "toram-chatbot-v2",
   "version": "1.0.0",
-  "description": "backend code from toram chatbot",
-  "license": "ISC",
-  "author": "",
-  "type": "module",
+  "description": "",
   "main": "index.js",
   "scripts": {
     "dev": "nodemon src/server.js"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
   "dependencies": {
-    "@azure/openai": "^2.0.0",
-    "@pinecone-database/pinecone": "^7.2.0",
-    "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "multer": "^2.1.1",
-    "openai": "^6.41.0",
-    "pdf2json": "^4.0.3",
-    "uuid": "^14.0.0"
+    "openai": "^6.42.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"

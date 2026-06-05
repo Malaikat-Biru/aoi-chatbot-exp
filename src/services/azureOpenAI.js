@@ -1,5 +1,5 @@
 import OpenAI from "openai";
-import tokenTracker from "../services/tokenTracker.js";
+import "dotenv/config";
 
 class AzureOpenAIService {
   constructor() {
@@ -10,13 +10,10 @@ class AzureOpenAIService {
 
     this.deploymentName =
       process.env.AZURE_OPENAI_DEPLOYMENT_NAME || "DeepSeek-V4-Pro";
-    console.log(`✅ DeepSeek client ready (model: ${this.deploymentName})`);
   }
 
   async chat(messages) {
     try {
-      console.log(`🤖 Calling ${this.deploymentName}...`);
-
       const response = await this.client.chat.completions.create({
         model: this.deploymentName,
         messages,
@@ -24,18 +21,38 @@ class AzureOpenAIService {
         temperature: 0.7,
       });
 
-      const answer = response.choices[0].message.content;
-
-      if (response.usage) {
-        tokenTracker.track(conversationId, response.usage);
-      }
-
-      console.log(`✅ Response received (${answer.length} chars)`);
-      return answer;
+      return response.choices[0].message.content;
     } catch (error) {
       console.error("❌ Chat error:", error.message);
-      throw error;
     }
+  }
+
+  async generateAnswer(question, context) {
+    const messages = [
+      {
+        role: "system",
+        content: `
+You are a Toram Online assistant.
+
+Answer ONLY using the provided context.
+
+If the answer cannot be found in the context,
+say "I couldn't find that information in the database."
+`,
+      },
+      {
+        role: "user",
+        content: `
+Context:
+${JSON.stringify(context, null, 2)}
+
+Question:
+${question}
+`,
+      },
+    ];
+
+    return await this.chat(messages);
   }
 }
 
